@@ -1,0 +1,5 @@
+{
+  "name": "Pixel Snake",
+  "description": "A retro-style, endless pixel snake game. Eat apples to grow, avoid hitting yourself. Features wall-wrapping, high scores, and touch controls for mobile.",
+  "requestFramePermissions": []
+}
