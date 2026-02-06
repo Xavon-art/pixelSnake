@@ -26,7 +26,7 @@ See the game in action:
 - Walls are safe! You will wrap around to the other side.
 - Don't crash into your own body.
 
-## 🏃‍♂️ How to Run
+## ▶️ How to Run
 
 ### 🛠️ Prerequisites
 
